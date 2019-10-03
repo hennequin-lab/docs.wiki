@@ -1,1 +1,2 @@
-Welcome to the docs wiki!
+- [Resources](https://github.com/hennequin-lab/docs/wiki/Resources)
+- [Setup](https://github.com/hennequin-lab/docs/wiki/Setup)
