@@ -1,4 +1,3 @@
-# Setting up your environment
 The instructions below are currently written for Mac OSX, 
 though procedure should be similar in Linux.
 
