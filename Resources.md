@@ -6,4 +6,5 @@
 - [Dune Manual](https://jbuilder.readthedocs.io/en/latest/index.html)
 
 ## OCaml Numerical Computing
+- [Owl Docs](https://ocaml.xyz/)
 - [PKP Tutorial](https://github.com/pkp-neuro/pkp-tutorials)
