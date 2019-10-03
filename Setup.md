@@ -76,7 +76,3 @@ cd ~/utils
 git clone https://github.com/hennequin-lab/juplot
 opam pin .
 ```
-
-## Useful OCaml Resources
-- [PKP Tutorial](https://github.com/pkp-neuro/pkp-tutorials)
-- [Cornell CS3110](https://www.cs.cornell.edu/courses/cs3110/2019sp/textbook/intro/3110.html) 
