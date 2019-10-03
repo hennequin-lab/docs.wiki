@@ -1,5 +1,5 @@
 ## OCaml Basics
-- [Cornell CS3110](https://www.cs.cornell.edu/courses/cs3110/2019sp/textbook.html)
+- [Cornell CS3110](https://www.cs.cornell.edu/courses/cs3110/2019sp/textbook/)
 - [Real World OCaml](http://dev.realworldocaml.org/index.html)
 - [Dune Manual](https://jbuilder.readthedocs.io/en/latest/index.html)
 
