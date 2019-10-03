@@ -65,6 +65,18 @@ opam install jupyter
 jupyter kernelspec install --name ocaml-jupyter ~/.opam/4.08.1+flambda/share/jupyter
 ```
 
+### Install Gp and Juplot
+```sh
+brew install gnuplot
+cd ~/utils
+git clone https://github.com/hennequin-lab/gp
+cd gp
+opam pin .
+cd ~/utils
+git clone https://github.com/hennequin-lab/juplot
+opam pin .
+```
+
 ## Useful OCaml Resources
 - [PKP Tutorial](https://github.com/pkp-neuro/pkp-tutorials)
 - [Cornell CS3110](https://www.cs.cornell.edu/courses/cs3110/2019sp/textbook/intro/3110.html) 
