@@ -1,5 +1,3 @@
-# Resources
-
 ## OCaml Basics
 - [Cornell CS3110](https://www.cs.cornell.edu/courses/cs3110/2019sp/textbook/intro/3110.html)
 - [Real World OCaml](http://dev.realworldocaml.org/index.html)
