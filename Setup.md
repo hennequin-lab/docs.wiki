@@ -75,3 +75,10 @@ cd ~/utils
 git clone https://github.com/hennequin-lab/juplot
 opam pin .
 ```
+
+### Install Gnuplot Palettes
+```sh
+cd ~/utils
+git clone https://github.com/Gnuplotting/gnuplot-palettes
+echo "set loadpath '~/utils/gnuplot-palette'" >> .gnuplot
+```
