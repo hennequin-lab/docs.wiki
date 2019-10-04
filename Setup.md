@@ -80,5 +80,5 @@ opam pin .
 ```sh
 cd ~/utils
 git clone https://github.com/Gnuplotting/gnuplot-palettes
-echo "set loadpath '~/utils/gnuplot-palette'" >> .gnuplot
+echo "set loadpath '~/utils/gnuplot-palette'" >> ~/.gnuplot
 ```
