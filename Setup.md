@@ -53,6 +53,7 @@ opam install lbfgs
 cd ~/utils
 git clone https://github.com/owlbarn/owl_opt
 cd owl_opt
+opam pin .
 ```
 
 ### Install Jupyter
